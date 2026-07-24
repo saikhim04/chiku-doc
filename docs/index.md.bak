@@ -1,0 +1,32 @@
+---
+layout: home
+
+hero:
+  name: Chiku
+  text: Your Licensed Kubernetes Chef
+  tagline: Kubernetes is deadly if you prepare it wrong, a delicacy when done right.
+  actions:
+    - theme: brand
+      text: Getting Started
+      link: /guide/getting-started
+    - theme: alt
+      text: GitHub
+      link: https://github.com/chiku-sh/chiku
+
+features:
+  - icon: ⚡
+    title: Fast and Minimal
+    details: >
+      One binary, one config file, one command to deploy. No YAML sprawl,
+      no operator manuals — just Procfile-compatible conventions that ship.
+  - icon: 🛡️
+    title: Safe by Default
+    details: >
+      Health checks, rolling updates, and rollback are wired in from day
+      one. Break production the hard way, not the accidental way.
+  - icon: 🧑‍💻
+    title: CLI First
+    details: >
+      Every capability is a scriptable command. No web console, no
+---
+Just text

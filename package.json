@@ -1,0 +1,29 @@
+{
+  "name": "chiku",
+  "version": "1.0.0",
+  "description": "Kubernetes is deadly if you prepare it wrong, a delicacy when done right. Chiku is your licensed chef.",
+  "main": "index.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chiku-sh/chiku.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/chiku-sh/chiku/issues"
+  },
+  "homepage": "https://github.com/chiku-sh/chiku#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
